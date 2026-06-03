@@ -1,0 +1,14 @@
+.venv/
+venv/
+ENV/
+.idea/
+*.iml
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.cache/
+htmlcov/
+.coverage
+.env
